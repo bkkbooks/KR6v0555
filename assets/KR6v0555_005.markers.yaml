@@ -245,7 +245,6 @@ markers:
   - {type: punctuation, offset: 1026, content: ，, id: KR6v0555_LC_005-bkkpn194}
   - {type: line-break, offset: 1043, content: '', id: KR6v0555_LC_005-0043a13, ed: LC, 'n': 0043a13}
   - {type: punctuation, offset: 1050, content: 。, id: KR6v0555_LC_005-bkkpn195}
-  - {type: substitution, offset: 1051, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 1059, content: （, id: KR6v0555_LC_005-bkkpn196}
   - {type: punctuation, offset: 1062, content: ）, id: KR6v0555_LC_005-bkkpn197}
   - {type: punctuation, offset: 1064, content: ；, id: KR6v0555_LC_005-bkkpn198}
@@ -312,7 +311,6 @@ markers:
   - {type: punctuation, offset: 1337, content: ）, id: KR6v0555_LC_005-bkkpn246}
   - {type: punctuation, offset: 1337, content: ，, id: KR6v0555_LC_005-bkkpn247}
   - {type: punctuation, offset: 1341, content: 。, id: KR6v0555_LC_005-bkkpn248}
-  - {type: substitution, offset: 1345, original: 眾, replacement: 衆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3370}}
   - {type: punctuation, offset: 1347, content: ，, id: KR6v0555_LC_005-bkkpn249}
   - {type: punctuation, offset: 1353, content: （, id: KR6v0555_LC_005-bkkpn250}
   - {type: line-break, offset: 1355, content: '', id: KR6v0555_LC_005-0044a11, ed: LC, 'n': 0044a11}
@@ -332,4 +330,4 @@ markers:
   - {type: xml-element, offset: 1411, content: '', id: pLC05p0044a0401_end, name: p, role: close, attrs: {'xml:id': pLC05p0044a0401, style: 'margin-left:0em;text-indent:2em'}}
   - {type: line-break, offset: 1411, content: '', id: KR6v0555_LC_005-0044a13, ed: LC, 'n': 0044a13}
   back: []
-hash: sha256:dd43902519249905d4f10d1b91a658321657c9374a28fcea4775b0e02a9121e8
+hash: sha256:ee6fcdb315b5eb4fda41d0c7cefe4dab6dee6c621f2c79e5011d19001f8135d1
